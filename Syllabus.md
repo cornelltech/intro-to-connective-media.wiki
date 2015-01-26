@@ -16,3 +16,5 @@ This is the week-by-week plan:
 |12<br/>4/16|Location and Quantified Self\*|Privacy|Monetization|TBD||
 |13<br/>4/23|Project Presentations||||**Data analysis assignment due! (class presentations)**|
 |14<br/>4/30|Sharing Economy\*||A/B Testing|TBD||
+
+\* subject to change based on class input
