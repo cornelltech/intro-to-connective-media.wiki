@@ -1,5 +1,3 @@
-## Schedule
-
 This is the week-by-week plan:
 
 | Week/Date | Title | Deep Dive | Special Topic | Tech Dive / Services | Comments |
