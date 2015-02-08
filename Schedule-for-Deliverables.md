@@ -1,0 +1,34 @@
+| Week<br/>Date | Read | Respond | Class presentation | Due |
+|:----------:|:------|:----------:|:--------------|:----------|
+|1<br/>1/22|||||
+|2<br/>1/29|[Hollan 92](#hollan92)|[here](http://goo.gl/forms/FyaQJvyc66)|Jing & Sean||
+|3<br/>2/5|[Grudin 94](#grudin94)|[here](http://goo.gl/forms/gdNvQwhzjB)|Xiaoyang	& Shawn||
+|4<br/>2/12|[Kraut 12](#kraut12)||Rohit	& Brandon||
+|5<br/>2/19|TBD||Alap	& Muhammad||
+|6<br/>2/26|[Gilbert 13](#gilbert13)||Daniel & Oliver||
+|7<br/>3/5|[Boyd 12](#boyd12)<br/>[Schwartz 12](#schwartz12)||Jonathan & Joanna|**Social data explorer assignment due!**|
+|8<br/>3/12|[Bryant 05](#bryant05)||Jing & Sean||
+|9<br/>3/19|[Teodoro 14](#teodoro14)||Xiaoyang	& Shawn||
+|10<br/>3/26|TBD||Rohit & Brandon|**Design assignment due! (class presentations)**|
+|11<br/>4/9|[Konstan 12](#konstan12)||Alap & Muhammad||
+|12<br/>4/16|TBD||Daniel & Oliver||
+|13<br/>4/23||||**Data analysis assignment due! (class presentations)**|
+|14<br/>4/30|TBD||Jonathan & Joanna||
+
+## Readings
+
+| Week Number | Title |
+|:-----------:|:------|
+|2|<a name="hollan92"></a>Jim Hollan and Scott Stornetta. 1992. [Beyond being there](https://www.cs.colorado.edu/~palen/courses/5919/CourseReadings/Beyond%20being%20there-hollan.pdf). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '92).|
+|3|<a name="grudin94"></a>Jonathan Grudin. 1994. [Groupware and social dynamics: eight challenges for developers](https://www.lri.fr/~mbl/ENS/CSCW/2013/papers/Grudin-CACM-94.pdf). Communications of the ACM 37, 1.|
+|4|<a name="kraut12"></a>Kraut, Robert E., Paul Resnick. Building successful online communities: Evidence-based social design. MIT Press, 2012. [Chapter 1](http://kraut.hciresearch.org/sites/kraut.hciresearch.org/files/articles/Resnick10-Intro-current.pdf) (confluence [link](https://confluence.cornell.edu/download/attachments/301957968/resnick10.pdf?api=v2)).|
+|5|TBD|
+|6|<a name="gilbert13"></a>Eric Gilbert. 2013. [Widespread underprovision on Reddit](https://confluence.cornell.edu/download/attachments/301957968/gilbert13.pdf?api=v2). In Proceedings of the 2013 conference on Computer supported cooperative work (CSCW '13).|
+|7|<a name="boyd12"></a>danah boyd. 2012. [The politics of "real names"](https://confluence.cornell.edu/download/attachments/301957968/boyd12.pdf?api=v2). Commun. ACM 55, 8 (August 2012).<br/><a name="schwartz12"></a>Raz Schwartz, Xiao Ma, Funda Kivran-Swaine, Mor Naaman. Anonymous with Friends: Perceptions and Practices in Familiar Anonymity Services. In submission.|
+|8|<a name="bryant05"></a>Susan L. Bryant, Andrea Forte, and Amy Bruckman. [Becoming Wikipedian: transformation of participation in a collaborative online encyclopedia](https://confluence.cornell.edu/download/attachments/301957968/bryant05.pdf?api=v2). In Proceedings of the 2005 international ACM SIGGROUP conference on Supporting group work (GROUP '05).|
+|9|<a name="teodoro14"></a>Rannie Teodoro, Pinar Ozturk, Mor Naaman, Winter Mason, and Janne Lindqvist. 2014. [The motivations and experiences of the on-demand mobile workforce](https://confluence.cornell.edu/download/attachments/301957968/teodoro14.pdf?api=v2). In Proceedings of the 17th ACM conference on Computer supported cooperative work & social computing (CSCW '14).|
+|10|TBD|
+|11|<a name="konstan12"></a>Konstan, Joseph A., and John Riedl. [Recommender systems: from algorithms to user experience](https://confluence.cornell.edu/download/attachments/301957968/konstan12.pdf?api=v2). User Modeling and User-Adapted Interaction 22, no. 1-2 (2012): 101-123.|
+|12|TBD|
+|13||
+|14|TBD|
