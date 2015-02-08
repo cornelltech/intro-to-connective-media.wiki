@@ -5,7 +5,7 @@
 |3<br/>2/5|[Grudin 94](#grudin94)||[here](http://goo.gl/forms/gdNvQwhzjB)|Xiaoyang	& Shawn||
 |4<br/>2/12|[Kraut 12](#kraut12)|||Rohit	& Brandon||
 |5<br/>2/19|TBD|||Alap	& Muhammad||
-|6<br/>2/26|[Gilbert 13](#gilbert13)|||Daniel & Oliver||
+|6<br/>2/26|[Gilbert 13](#gilbert13)|||Daniel & Oliver| Social data explorer: last day for planning feedback |
 |7<br/>3/5|[Boyd 12](#boyd12)<br/>[Schwartz 12](#schwartz12)|||Jonathan & Joanna|**Social data explorer assignment due!**|
 |8<br/>3/12|[Bryant 05](#bryant05)|||Jing & Sean||
 |9<br/>3/19|[Teodoro 14](#teodoro14)|||Xiaoyang	& Shawn||
