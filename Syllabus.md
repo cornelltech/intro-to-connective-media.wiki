@@ -1,3 +1,6 @@
+## NOT USED NOT UPDATED PLEASE SEE FRONT PAGE -- WILL BE DELETED SOON.
+
+
 | Week/Date | Title | Deep Dive | Special Topic | Tech Dive / Services |
 |:----------|:------|:----------|:--------------|:----------|
 |1<br/>1/22|Intro to Everything [slides](https://confluence.cornell.edu/download/attachments/302745741/class%201%20overview%20and%20oauth.pdf?api=v2)|||O-Auth|
