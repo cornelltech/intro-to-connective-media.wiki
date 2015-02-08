@@ -1,19 +1,19 @@
-| Week<br/>Date | Read | Respond | Class presentation | Due |
-|:----------:|:------|:----------:|:--------------|:----------|
-|1<br/>1/22|||||
-|2<br/>1/29|[Hollan 92](#hollan92)|[here](http://goo.gl/forms/FyaQJvyc66)|Jing & Sean||
-|3<br/>2/5|[Grudin 94](#grudin94)|[here](http://goo.gl/forms/gdNvQwhzjB)|Xiaoyang	& Shawn||
-|4<br/>2/12|[Kraut 12](#kraut12)||Rohit	& Brandon||
-|5<br/>2/19|TBD||Alap	& Muhammad||
-|6<br/>2/26|[Gilbert 13](#gilbert13)||Daniel & Oliver||
-|7<br/>3/5|[Boyd 12](#boyd12)<br/>[Schwartz 12](#schwartz12)||Jonathan & Joanna|**Social data explorer assignment due!**|
-|8<br/>3/12|[Bryant 05](#bryant05)||Jing & Sean||
-|9<br/>3/19|[Teodoro 14](#teodoro14)||Xiaoyang	& Shawn||
-|10<br/>3/26|TBD||Rohit & Brandon|**Design assignment due! (class presentations)**|
-|11<br/>4/9|[Konstan 12](#konstan12)||Alap & Muhammad||
-|12<br/>4/16|TBD||Daniel & Oliver||
-|13<br/>4/23||||**Data analysis assignment due! (class presentations)**|
-|14<br/>4/30|TBD||Jonathan & Joanna||
+| Week<br/>Date | Read | Services | Respond | Class presentation | Due |
+|:----------:|:------|:----------:|:----------:|:--------------|:----------|
+|1<br/>1/22||||||
+|2<br/>1/29|[Hollan 92](#hollan92)||[here](http://goo.gl/forms/FyaQJvyc66)|Jing & Sean||
+|3<br/>2/5|[Grudin 94](#grudin94)||[here](http://goo.gl/forms/gdNvQwhzjB)|Xiaoyang	& Shawn||
+|4<br/>2/12|[Kraut 12](#kraut12)|||Rohit	& Brandon||
+|5<br/>2/19|TBD|||Alap	& Muhammad||
+|6<br/>2/26|[Gilbert 13](#gilbert13)|||Daniel & Oliver||
+|7<br/>3/5|[Boyd 12](#boyd12)<br/>[Schwartz 12](#schwartz12)|||Jonathan & Joanna|**Social data explorer assignment due!**|
+|8<br/>3/12|[Bryant 05](#bryant05)|||Jing & Sean||
+|9<br/>3/19|[Teodoro 14](#teodoro14)|||Xiaoyang	& Shawn||
+|10<br/>3/26|TBD|||Rohit & Brandon|**Design assignment due! (class presentations)**|
+|11<br/>4/9|[Konstan 12](#konstan12)|||Alap & Muhammad||
+|12<br/>4/16|TBD|||Daniel & Oliver||
+|13<br/>4/23|||||**Data analysis assignment due! (class presentations)**|
+|14<br/>4/30|TBD|||Jonathan & Joanna||
 
 ## Readings
 
