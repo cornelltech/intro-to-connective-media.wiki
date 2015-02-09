@@ -5,7 +5,7 @@
 |3<br/>2/5|[Grudin 94](#grudin94)|Slack, What'sApp, Hipchat, Trello|[here](http://goo.gl/forms/gdNvQwhzjB)|Xiaoyang	& Shawn||
 |4<br/>2/12|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Facebook Rooms](http://www.rooms.me/), [Something Awful forums](http://forums.somethingawful.com/), [Reddit Books](http://www.reddit.com/r/books/)|[here](http://goo.gl/forms/AUyoswgw4r)|Rohit	& Brandon||
 |5<br/>2/19|TBD|Twitter, Facebook, Pinterest, LinkedIn, Tumblr||Alap	& Muhammad||
-|6<br/>2/26|[Gilbert 13](#gilbert13)|Reddit, BuzzFeed, [Digg](http://digg.com), NY Times, Medium, Circa||Daniel & Oliver| Social data explorer: last day for planning feedback |
+|6<br/>2/26|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [NY Times](http://nytimes.com), [Medium](http://medium.com), [Circa](http://cir.ca/)||Daniel & Oliver| Social data explorer: last day for planning feedback |
 |7<br/>3/5|[Boyd 12](#boyd12)<br/>[Schwartz 12](#schwartz12)|Secret, YikYak, 4chan||Jonathan & Joanna|**Social data explorer assignment due!**|
 |8<br/>3/12|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Scratch||Jing & Sean||
 |9<br/>3/19|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org||Xiaoyang	& Shawn||
