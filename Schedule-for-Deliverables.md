@@ -1,19 +1,19 @@
 | Week<br/>Date | Read | Services | Respond | Class presentation | Due |
 |:----------:|:------|:----------:|:----------:|:--------------|:----------|
 |1<br/>1/22||||||
-|2<br/>1/29|[Hollan 92](#hollan92)||[here](http://goo.gl/forms/FyaQJvyc66)|Jing & Sean||
-|3<br/>2/5|[Grudin 94](#grudin94)||[here](http://goo.gl/forms/gdNvQwhzjB)|Xiaoyang	& Shawn||
-|4<br/>2/12|[Kraut 12](#kraut12)|||Rohit	& Brandon||
-|5<br/>2/19|TBD|||Alap	& Muhammad||
-|6<br/>2/26|[Gilbert 13](#gilbert13)|||Daniel & Oliver| Social data explorer: last day for planning feedback |
-|7<br/>3/5|[Boyd 12](#boyd12)<br/>[Schwartz 12](#schwartz12)|||Jonathan & Joanna|**Social data explorer assignment due!**|
-|8<br/>3/12|[Bryant 05](#bryant05)|||Jing & Sean||
-|9<br/>3/19|[Teodoro 14](#teodoro14)|||Xiaoyang	& Shawn||
-|10<br/>3/26|TBD|||Rohit & Brandon|**Design assignment due! (class presentations)**|
-|11<br/>4/9|[Konstan 12](#konstan12)|||Alap & Muhammad||
-|12<br/>4/16|TBD|||Daniel & Oliver||
+|2<br/>1/29|[Hollan 92](#hollan92)|Skype, Snapchat, Facebook Messenger, Words with Friends|[here](http://goo.gl/forms/FyaQJvyc66)|Jing & Sean||
+|3<br/>2/5|[Grudin 94](#grudin94)|Slack, What'sApp, Hipchat, Trello|[here](http://goo.gl/forms/gdNvQwhzjB)|Xiaoyang	& Shawn||
+|4<br/>2/12|[Kraut 12](#kraut12)|[Patients Like Me](http://www.patientslikeme.com/), [Facebook Rooms](http://www.rooms.me/), [Something Awful forums](http://forums.somethingawful.com/), [Reddit Books](http://www.reddit.com/r/books/)||Rohit	& Brandon||
+|5<br/>2/19|TBD|Twitter, Facebook, Pinterest, LinkedIn, Tumblr||Alap	& Muhammad||
+|6<br/>2/26|[Gilbert 13](#gilbert13)|Reddit, BuzzFeed, NY Times, Medium, Circa||Daniel & Oliver| Social data explorer: last day for planning feedback |
+|7<br/>3/5|[Boyd 12](#boyd12)<br/>[Schwartz 12](#schwartz12)|Secret, YikYak, 4chan||Jonathan & Joanna|**Social data explorer assignment due!**|
+|8<br/>3/12|[Bryant 05](#bryant05)|Wikipedia, Github, Stack Exchange, Scratch||Jing & Sean||
+|9<br/>3/19|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org||Xiaoyang	& Shawn||
+|10<br/>3/26|TBD|Instagram, Flickr, 500px, YouTube, Vimeo||Rohit & Brandon|**Design assignment due! (class presentations)**|
+|11<br/>4/9|[Konstan 12](#konstan12)|Netflix, Hulu, AOL On, Yahoo Screen||Alap & Muhammad||
+|12<br/>4/16|TBD|TBD||Daniel & Oliver||
 |13<br/>4/23|||||**Data analysis assignment due! (class presentations)**|
-|14<br/>4/30|TBD|||Jonathan & Joanna||
+|14<br/>4/30|TBD|TBD||Jonathan & Joanna||
 
 ## Readings
 
