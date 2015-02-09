@@ -7,7 +7,7 @@
 |5<br/>2/19|TBD|Twitter, Facebook, Pinterest, LinkedIn, Tumblr||Alap	& Muhammad||
 |6<br/>2/26|[Gilbert 13](#gilbert13)|Reddit, BuzzFeed, NY Times, Medium, Circa||Daniel & Oliver| Social data explorer: last day for planning feedback |
 |7<br/>3/5|[Boyd 12](#boyd12)<br/>[Schwartz 12](#schwartz12)|Secret, YikYak, 4chan||Jonathan & Joanna|**Social data explorer assignment due!**|
-|8<br/>3/12|[Bryant 05](#bryant05)|Wikipedia, Github, Stack Exchange, Scratch||Jing & Sean||
+|8<br/>3/12|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Scratch||Jing & Sean||
 |9<br/>3/19|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org||Xiaoyang	& Shawn||
 |10<br/>3/26|TBD|Instagram, Flickr, 500px, YouTube, Vimeo||Rohit & Brandon|**Design assignment due! (class presentations)**|
 |11<br/>4/9|[Konstan 12](#konstan12)|Netflix, Hulu, AOL On, Yahoo Screen||Alap & Muhammad||
@@ -25,7 +25,7 @@
 |5|TBD|
 |6|<a name="gilbert13"></a>Eric Gilbert. 2013. [Widespread underprovision on Reddit](https://confluence.cornell.edu/download/attachments/301957968/gilbert13.pdf?api=v2). In Proceedings of the 2013 conference on Computer supported cooperative work (CSCW '13).|
 |7|<a name="boyd12"></a>danah boyd. 2012. [The politics of "real names"](https://confluence.cornell.edu/download/attachments/301957968/boyd12.pdf?api=v2). Commun. ACM 55, 8 (August 2012).<br/><a name="schwartz12"></a>Raz Schwartz, Xiao Ma, Funda Kivran-Swaine, Mor Naaman. Anonymous with Friends: Perceptions and Practices in Familiar Anonymity Services. In submission.|
-|8|<a name="bryant05"></a>Susan L. Bryant, Andrea Forte, and Amy Bruckman. [Becoming Wikipedian: transformation of participation in a collaborative online encyclopedia](https://confluence.cornell.edu/download/attachments/301957968/bryant05.pdf?api=v2). In Proceedings of the 2005 international ACM SIGGROUP conference on Supporting group work (GROUP '05).|
+|8|<a name="preece09"></a>Preece, J. and B. Shneiderman (2009) [The Reader-to-Leader Framework: Motivating Technology-Mediated Social Participation](https://confluence.cornell.edu/download/attachments/301957968/preece09.pdf?api=v2), AIS Transactions on Human-Computer Interaction, (1) 1, pp. 13-32 |
 |9|<a name="teodoro14"></a>Rannie Teodoro, Pinar Ozturk, Mor Naaman, Winter Mason, and Janne Lindqvist. 2014. [The motivations and experiences of the on-demand mobile workforce](https://confluence.cornell.edu/download/attachments/301957968/teodoro14.pdf?api=v2). In Proceedings of the 17th ACM conference on Computer supported cooperative work & social computing (CSCW '14).|
 |10|TBD|
 |11|<a name="konstan12"></a>Konstan, Joseph A., and John Riedl. [Recommender systems: from algorithms to user experience](https://confluence.cornell.edu/download/attachments/301957968/konstan12.pdf?api=v2). User Modeling and User-Adapted Interaction 22, no. 1-2 (2012): 101-123.|
