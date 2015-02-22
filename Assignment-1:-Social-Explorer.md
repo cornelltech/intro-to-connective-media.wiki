@@ -3,7 +3,7 @@
 ## Submission Instructions:
 * Email Mor a link to your application, website, a PDF file, or any other format that can be easily opened and not require any specific app installed. Your submission should include an explanation of what is going on, not just the output. 
 
-* This is an group (pair) submission. You can work in groups of two, and form whatever group you wish. Note: for assignments 2 and 3 you will be asked to pair up with a different person, so take that into account. 
+* This is a group (pair) submission. You can work in groups of two, and form whatever group you wish. Note: for assignments 2 and 3 you will be asked to pair up with a different person, so take that into account. 
 
 * If you want, you can receive feedback on your idea **by Feb 27**. 
 
