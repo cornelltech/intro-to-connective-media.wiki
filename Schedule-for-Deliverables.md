@@ -7,7 +7,7 @@
 |5<br/>2/19|[Bernstein 13](#bernstein13)<br/>[Naaman 10](#naaman10)|Twitter, Facebook, Pinterest, LinkedIn, Tumblr|[here](http://goo.gl/forms/G9QYA2zxX2)|Alap	& Muhammad||
 |6<br/>2/26|[Gilbert 13](#gilbert13)|[Reddit](http://reddit.com), [BuzzFeed](http://buzzfeed.com), [Digg](http://digg.com), [NY Times](http://nytimes.com), [Medium](http://medium.com), [Circa](http://cir.ca/)|[here](http://goo.gl/forms/Zsq5j5rtYP)|Daniel & Oliver| Social data explorer: last day for planning feedback |
 |7<br/>3/5|[Boyd 12](#boyd12)<br/>[Schwartz 12](#schwartz14)|Secret, YikYak, 4chan|[here](http://goo.gl/forms/paeToHSjng)|Jonathan & Joanna|**Social data explorer assignment due!**|
-|8<br/>3/12|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Scratch||Jing & Sean||
+|8<br/>3/12|[Preece 09](#preece09)|Wikipedia, Github, Stack Exchange, Scratch|[here](http://goo.gl/forms/KExR1xoEVy)|Jing & Sean||
 |9<br/>3/19|[Teodoro 14](#teodoro14)|TaskRabbit, Amazon Mechanical Turk, oDesk, Zooniverse.org||Xiaoyang	& Shawn||
 |10<br/>3/26|TBD|Instagram, Flickr, 500px, YouTube, Vimeo||Rohit & Brandon|**Design assignment due! (class presentations)**|
 |11<br/>4/9|[Konstan 12](#konstan12)|Netflix, Hulu, AOL On, Yahoo Screen||Alap & Muhammad||
