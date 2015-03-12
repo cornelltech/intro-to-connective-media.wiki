@@ -32,8 +32,8 @@ In your submission include at most two paragraph (few short sentences) describin
 You may use your HCI project as inspiration or source for this project, but it has to be “Connective Media”-ish.
 
 ### Sample digital resources for low-fi interactive prototyping:
-http://quirktools.com/wires/
-http://www.balsamiq.com/
+[Quirk Tools](http://quirktools.com/wires/)
+[Balsamiq](http://www.balsamiq.com/)
 
 ### Allowed Reusable Materials
 You are allowed to use any visual, icon, or picture from other sources in your work as long as they are in supporting role. In other words, don’t copy other people’s designs, but feel free to borrow minor visual elements.
