@@ -37,6 +37,7 @@ You may use any data you wish — existing data, data you retrieve from the Web 
    * [Stanford SNAP, networks and more](http://snap.stanford.edu/data/)
    * [Inside-R list of datasets](http://www.inside-r.org/howto/finding-data-internet)
    * [CrowdFlower Datasets](http://www.crowdflower.com/data-for-everyone)
+   * [Beer reviews, 50,000 of them](http://jmcauley.ucsd.edu/cse255/data/beer/beer_50000.json)
 
 [The projects](http://snap.stanford.edu/class/cs224w-2013/projects.html) in a much-larger-in-scope project in a Stanford class can provide some inspiration:
 
