@@ -12,7 +12,7 @@
 |10<br/>3/26|TBD|Instagram, Flickr, 500px, YouTube, Vimeo||Rohit & Brandon|**[Design assignment](https://github.com/cornelltech/intro-to-connective-media/wiki/Assignment-2:-Design) due! (class presentations)**|
 |11<br/>4/9|[Konstan 12](#konstan12)|Netflix, Hulu, AOL On, Yahoo Screen|[here](http://goo.gl/forms/NNJqK9BkLr)|Alap & Muhammad||
 |12<br/>4/16|TBD|TBD||Daniel & Oliver||
-|13<br/>4/23|||||**Data analysis assignment due! (class presentations)**|
+|13<br/>4/23|||||**[Data analysis assignment](https://github.com/cornelltech/intro-to-connective-media/wiki/Assignment-3:-Data-Analysis) due! (class presentations)**|
 |14<br/>4/30|TBD|TBD||Jonathan & Joanna||
 
 ## Readings
