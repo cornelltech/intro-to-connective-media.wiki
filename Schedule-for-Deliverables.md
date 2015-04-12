@@ -29,6 +29,6 @@
 |9|<a name="teodoro14"></a>Rannie Teodoro, Pinar Ozturk, Mor Naaman, Winter Mason, and Janne Lindqvist. 2014. [The motivations and experiences of the on-demand mobile workforce](https://confluence.cornell.edu/download/attachments/301957968/teodoro14.pdf?api=v2). In Proceedings of the 17th ACM conference on Computer supported cooperative work & social computing (CSCW '14).|
 |10|TBD|
 |11|<a name="konstan12"></a>Konstan, Joseph A., and John Riedl. [Recommender systems: from algorithms to user experience](https://confluence.cornell.edu/download/attachments/301957968/konstan12.pdf?api=v2). User Modeling and User-Adapted Interaction 22, no. 1-2 (2012): 101-123.|
-|12|<a name="masden14"></a>Masden, Christina A. and Grevet, Catherine and Grinter, Rebecca E. and Gilbert, Eric and Edwards, W. Keith (CHI '14)[Tensions in Scaling-up Community Social Media: A Multi-neighborhood Study of Nextdoor](https://confluence.cornell.edu/download/attachments/301957968/masden14.pdf?api=v2)|
+|12|<a name="masden14"></a>Masden, Christina A. and Grevet, Catherine and Grinter, Rebecca E. and Gilbert, Eric and Edwards, W. Keith (CHI '14) [Tensions in Scaling-up Community Social Media: A Multi-neighborhood Study of Nextdoor](https://confluence.cornell.edu/download/attachments/301957968/masden14.pdf?api=v2)|
 |13||
 |14|TBD|
