@@ -12,8 +12,8 @@
 |10<br/>3/26|TBD|Instagram, Flickr, 500px, YouTube, Vimeo||Rohit & Brandon|**[Design assignment](https://github.com/cornelltech/intro-to-connective-media/wiki/Assignment-2:-Design) due! (class presentations)**|
 |11<br/>4/9|[Konstan 12](#konstan12)|Netflix, Hulu, AOL On, Yahoo Screen|[here](http://goo.gl/forms/NNJqK9BkLr)|Alap & Muhammad||
 |12<br/>4/16|[Masden 14](#masden14)|NextDoor, [Ingress](http://ingress.com), iNeighbors, Swarm|[here](http://goo.gl/forms/9x1WTWbOKf)|Daniel & Oliver||
-|13<br/>4/23|||||**[Data analysis assignment](https://github.com/cornelltech/intro-to-connective-media/wiki/Assignment-3:-Data-Analysis) due! (class presentations)**|
-|14<br/>4/30|TBD|TBD||Jonathan & Joanna||
+|13<br/>4/20|TBD|TBD||Jonathan & Joanna||
+|14<br/>4/30|||||**[Data analysis assignment](https://github.com/cornelltech/intro-to-connective-media/wiki/Assignment-3:-Data-Analysis) due 4/28! (class presentations)**|
 
 ## Readings
 
@@ -30,5 +30,4 @@
 |10|TBD|
 |11|<a name="konstan12"></a>Konstan, Joseph A., and John Riedl. [Recommender systems: from algorithms to user experience](https://confluence.cornell.edu/download/attachments/301957968/konstan12.pdf?api=v2). User Modeling and User-Adapted Interaction 22, no. 1-2 (2012): 101-123.|
 |12|<a name="masden14"></a>Masden, Christina A. and Grevet, Catherine and Grinter, Rebecca E. and Gilbert, Eric and Edwards, W. Keith (CHI '14) [Tensions in Scaling-up Community Social Media: A Multi-neighborhood Study of Nextdoor](https://confluence.cornell.edu/download/attachments/301957968/masden14.pdf?api=v2)|
-|13||
-|14|TBD|
+|13| TBD |
