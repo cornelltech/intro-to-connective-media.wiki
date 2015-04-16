@@ -1,4 +1,4 @@
-## Due Saturday April 25th at 5pm
+## Due Tuesday April 28th at 5pm (extended with class consensus)
 
 ## Submission Instructions:
 * Email **Nir** an iPython notebook link or HTML. Your submission should include an explanation of what analysis is being performed, not just the output (see requirements below).
@@ -6,8 +6,6 @@
 * This is a group (pair) submission. Note: you cannot pair with someone you worked with on assignments 1 or 2.
 
 * If you want, you can receive feedback on your idea by April 17.
-
-* I am open to extending the deadline to April 28 -- need full class consensus.
 
 ## Assignment Description
 
